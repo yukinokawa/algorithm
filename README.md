@@ -1,6 +1,6 @@
 # Algorithm
 
-SWEA 문제를 Java로 풀고 정리하는 저장소입니다. 풀이 과정은 [Velog의 SWEA 시리즈](https://velog.io/@rmflsvheh/series/SWEA)에 적습니다.
+알고리즘 문제를 Java로 풀고 정리하는 저장소입니다. 풀이 과정은 Velog에 작성했습니다.
 
 ## SWEA
 
