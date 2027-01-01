@@ -9,11 +9,11 @@ SWEA 문제를 Java로 풀고, 직접 작성한 코드와 개선한 코드를 �
 | 1936 | 1대1 가위바위보 | D1 | 조건문 단순화 | [Java](./swea/1936/Solution.java) | [Java](./swea/1936/improved/Solution.java) | [Velog](https://velog.io/@rmflsvheh/SWEA-1936-1%EB%8C%801-%EA%B0%80%EC%9C%84%EB%B0%94%EC%9C%84%EB%B3%B4-Java) |
 | 1959 | 두 개의 숫자열 | D2 | 배열 탐색, 참조 교환 | [Java](./swea/1959/Solution.java) | [Java](./swea/1959/improved/Solution.java) | [Velog](https://velog.io/@rmflsvheh/SWEA-1959-%EB%91%90-%EA%B0%9C%EC%9D%98-%EC%88%AB%EC%9E%90%EC%97%B4-Java) |
 | 1961 | 숫자 배열 회전 | D2 | 2차원 배열, 인덱스 변환 | [Java](./swea/1961/Solution.java) | [Java](./swea/1961/improved/Solution.java) | [Velog](https://velog.io/@rmflsvheh/SWEA-1961-%EC%88%AB%EC%9E%90-%EB%B0%B0%EC%97%B4-%ED%9A%8C%EC%A0%84-Java) |
-| 2058 | 자릿수 더하기 | D1 | 반복문의 종료 조건 | - | [Java](./swea/2058/improved/Solution.java) | [Velog](https://velog.io/@rmflsvheh/SWEA-2058-%EC%9E%90%EB%A6%BF%EC%88%98-%EB%8D%94%ED%95%98%EA%B8%B0-Java) |
+| 2058 | 자릿수 더하기 | D1 | 반복문의 종료 조건 | [Java](./swea/2058/Solution.java) | [Java](./swea/2058/improved/Solution.java) | [Velog](https://velog.io/@rmflsvheh/SWEA-2058-%EC%9E%90%EB%A6%BF%EC%88%98-%EB%8D%94%ED%95%98%EA%B8%B0-Java) |
 | 2063 | 중간값 찾기 | D1 | 정렬 | [Java](./swea/2063/Solution.java) | [Java](./swea/2063/improved/Solution.java) | [Velog](https://velog.io/@rmflsvheh/SWEA-2063-%EC%A4%91%EA%B0%84%EA%B0%92-%EC%B0%BE%EA%B8%B0-Java) |
 | 12712 | 파리퇴치3 | D2 | 완전 탐색, 방향 배열 | [Java](./swea/12712/Solution.java) | [Java](./swea/12712/improved/Solution.java) | [Velog](https://velog.io/@rmflsvheh/SWEA-12712-%ED%8C%8C%EB%A6%AC%ED%87%B4%EC%B9%983-Java) |
 
-개선 코드는 AI의 코드 리뷰를 참고해 작성했습니다. 2058번은 개선 코드만 올렸습니다.
+개선 코드는 AI의 코드 리뷰를 참고해 작성했습니다. 2058번의 작성 코드는 105처럼 중간에 0이 있는 수에서 틀리며, 개선 코드에서 종료 조건을 고쳤습니다.
 
 ## 대표 풀이
 
