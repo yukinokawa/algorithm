@@ -1,18 +1,33 @@
 import java.util.Scanner;
+import java.io.FileInputStream;
 
 // SWEA 1936. 1대1 가위바위보
-// 1: 가위, 2: 바위, 3: 보 (비기는 경우 없음)
-class Solution {
-    public static void main(String[] args) {
+class Solution
+{
+    public static void main(String args[]) throws Exception
+    {
         Scanner sc = new Scanner(System.in);
-        int a = sc.nextInt();
-        int b = sc.nextInt();
+        int T;
+        T=sc.nextInt();
 
-        // A가 이기는 경우: (가위, 보), (바위, 가위), (보, 바위)
-        if ((a == 1 && b == 3) || (a == 2 && b == 1) || (a == 3 && b == 2)) {
-            System.out.println("A");
-        } else {
-            System.out.println("B");
+        String res = "";
+
+        if(T==1) {
+            T=sc.nextInt();
+            if(T==2) res = "B";
+            else res = "A";
         }
+        else if (T==2) {
+            T=sc.nextInt();
+            if(T==1) res = "A";
+            else res = "B";
+        }
+        else {
+            T=sc.nextInt();
+            if(T==1) res = "B";
+            else res = "A";
+        }
+
+        System.out.println(res);
     }
 }

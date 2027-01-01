@@ -1,33 +1,28 @@
 import java.util.Scanner;
 
 // SWEA 1961. 숫자 배열 회전
-class Solution {
-    // a를 시계 방향으로 90도 회전한 결과를 b에 저장
-    static void rotation(int[][] a, int[][] b, int n) {
-        for (int x = 0; x < n; x++) {
-            for (int y = 0; y < n; y++) {
-                b[y][n - 1 - x] = a[x][y];
+class Solution
+{
+    static void rotation(int[][] a, int[][] b, int m) {
+        for(int x=0 ; x<m ; x++) {
+            for (int y=0 ; y<m ; y++) {
+                b[y][m-1-x] = a[x][y];
             }
         }
     }
 
-    // 배열의 한 행을 공백 없이 이어 붙이기
-    static void appendRow(StringBuilder sb, int[] row) {
-        for (int v : row) {
-            sb.append(v);
-        }
-    }
-
-    public static void main(String[] args) {
+    public static void main(String args[]) throws Exception
+    {
         Scanner sc = new Scanner(System.in);
-        StringBuilder sb = new StringBuilder();
         int T = sc.nextInt();
 
-        for (int t = 1; t <= T; t++) {
+        for(int test_case = 1; test_case <= T; test_case++)
+        {
             int n = sc.nextInt();
             int[][] arr = new int[n][n];
-            for (int x = 0; x < n; x++) {
-                for (int y = 0; y < n; y++) {
+
+            for(int x=0 ; x<n ; x++) {
+                for(int y=0 ; y<n ; y++){
                     arr[x][y] = sc.nextInt();
                 }
             }
@@ -35,20 +30,29 @@ class Solution {
             int[][] arr90 = new int[n][n];
             int[][] arr180 = new int[n][n];
             int[][] arr270 = new int[n][n];
+
             rotation(arr, arr90, n);
             rotation(arr90, arr180, n);
             rotation(arr180, arr270, n);
 
-            sb.append("#").append(t).append("\n");
-            for (int x = 0; x < n; x++) {
-                appendRow(sb, arr90[x]);
-                sb.append(" ");
-                appendRow(sb, arr180[x]);
-                sb.append(" ");
-                appendRow(sb, arr270[x]);
-                sb.append("\n");
+            System.out.println("#" + test_case);
+
+            for(int x=0 ; x<n ; x++) {
+                for(int y=0 ; y<n ; y++){
+                    System.out.print(arr90[x][y]);
+                }
+                System.out.print(" ");
+
+                for(int y=0 ; y<n ; y++){
+                    System.out.print(arr180[x][y]);
+                }
+                System.out.print(" ");
+
+                for(int y=0 ; y<n ; y++){
+                    System.out.print(arr270[x][y]);
+                }
+                System.out.println();
             }
         }
-        System.out.print(sb);
     }
 }
