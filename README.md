@@ -1,6 +1,6 @@
 # Algorithm
 
-SWEA 문제를 Java로 풀고, 직접 작성한 코드와 개선한 코드를 나누어 올린 저장소입니다. 틀린 이유와 고친 과정은 [Velog](https://velog.io/@rmflsvheh/series/SWEA)에 정리했습니다.
+SWEA 문제를 Java로 풀고, 직접 작성한 코드와 개선한 코드를 나누어 올린 저장소입니다. 자세한 개선 과정은 [Velog](https://velog.io/@rmflsvheh/series/SWEA)에 정리했습니다.
 
 ## 풀이 목록
 
