@@ -12,7 +12,7 @@ class Solution {
         }
         if (k == arr.length) return;
 
-        top(arr, k + 1, sum, b); // k번째 점원을 제외
+        top(arr, k + 1, sum, b);          // k번째 점원을 제외
         top(arr, k + 1, sum + arr[k], b); // k번째 점원을 선택
     }
 
